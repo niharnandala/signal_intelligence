@@ -1,0 +1,16 @@
+{
+    "accuracy": 0.4968,
+    "macro_precision": 0.49604431024167217,
+    "macro_recall": 0.4968,
+    "macro_f1": 0.4940501586401834,
+    "weighted_precision": 0.4960443102416723,
+    "weighted_recall": 0.4968,
+    "weighted_f1": 0.49405015864018337,
+    "roc_auc_ovr_macro": 0.8173086333333334,
+    "log_loss": 1.0304683446884155,
+    "cohen_kappa": 0.3710000000000001,
+    "matthews_corrcoef": 0.37225464365543615,
+    "best_epoch": 10.0,
+    "training_time_seconds": 25.016857147216797,
+    "model_parameters": 298245.0
+}

@@ -1,0 +1,26 @@
+
+# Python environment
+.venv/
+.venv314/
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Original and processed datasets
+data/
+processed_data/
+*.pkl
+*.npz
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Optuna database
+*.db
+
+# System files
+.DS_Store
+Thumbs.db

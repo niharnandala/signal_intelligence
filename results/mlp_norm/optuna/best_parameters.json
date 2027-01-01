@@ -1,0 +1,11 @@
+{
+    "best_validation_macro_f1": 0.5041985881890063,
+    "best_parameters": {
+        "architecture": "512-256-128",
+        "dropout": 0.22526542692392496,
+        "learning_rate": 0.0007657297271504832,
+        "batch_size": 64,
+        "optimizer": "Adam",
+        "weight_decay": 5.589086339948294e-05
+    }
+}
